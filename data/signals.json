@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-27",
-  "generated_utc": "2026-11-28T15:59:06+00:00",
+  "as_of": "2026-11-30",
+  "generated_utc": "2026-12-01T11:08:13+00:00",
   "portfolio_as_of": "2026-10-19",
   "regime": {
     "current": "stress",
@@ -11,41 +11,41 @@
   },
   "portfolio": {
     "core": 51.4,
-    "equity": 14.2,
-    "cta": 15.0,
-    "cash": 19.4
+    "equity": 14.3,
+    "cta": 10.0,
+    "cash": 24.3
   },
   "model_weights": {
     "core": 51.4,
-    "equity": 14.2,
+    "equity": 14.3,
     "cta": 10.0,
-    "cash": 24.4
+    "cash": 24.3
   },
   "target": {
     "core": 50.0,
     "equity": 15.0,
-    "cta": 10.0,
-    "cash": 25.0
+    "cta": 15.0,
+    "cash": 20.0
   },
   "actions_this_week": [
     {
-      "date": "2026-11-20",
+      "date": "2026-11-30",
       "block": "cta",
-      "from_weight": 15.0,
-      "to_weight": 10.0,
-      "reason": "скоринг CTA 5 → 10%",
-      "signal_date": "2026-11-20",
-      "when": "2026-11-23",
+      "from_weight": 10.0,
+      "to_weight": 15.0,
+      "reason": "скоринг CTA 6 → 15%",
+      "signal_date": "2026-11-30",
+      "when": "2026-12-07",
       "urgent": false,
-      "preliminary": false
+      "preliminary": true
     }
   ],
-  "signal_day": "2026-11-27",
-  "signal_final": true,
-  "execute_on": "2026-11-30",
+  "signal_day": "2026-12-04",
+  "signal_final": false,
+  "execute_on": "2026-12-07",
   "core": {
     "peak": 87.73,
-    "drawdown_pct": -7.36,
+    "drawdown_pct": -7.08,
     "ladder_step": 1,
     "next_step_pct": "−14% → ядро 40%",
     "paused": false,
@@ -57,15 +57,15 @@
     ]
   },
   "cta_score": {
-    "total": 5,
-    "weight": 10.0,
+    "total": 6,
+    "weight": 15.0,
     "cut": false,
     "components": {
       "tlt_vs_sma200": 1,
       "sma50_vs_sma200": 2,
       "y10_chg": 0,
       "rates_vol": 2,
-      "dbmf_vs_sma100": 0
+      "dbmf_vs_sma100": 1
     }
   },
   "tracks": {
@@ -77,26 +77,26 @@
         "rsi_divergence": "bearish"
       },
       "metrics": {
-        "tlt": 81.27,
-        "sma50": 79.86,
-        "sma200": 82.56,
-        "dist_sma200_pct": -1.56,
-        "sma50_vs_sma200_pct": -3.27,
+        "tlt": 81.51,
+        "sma50": 79.87,
+        "sma200": 82.53,
+        "dist_sma200_pct": -1.24,
+        "sma50_vs_sma200_pct": -3.22,
         "above_sma200_days": 0,
-        "rsi": 54.3
+        "rsi": 56.0
       }
     },
     "rates": {
       "metrics": {
-        "y2": 4.61,
-        "y10": 4.94,
-        "y30": 5.32,
-        "y10_chg_20d_bp": -5.3,
-        "rv10y_bp": 6.36,
-        "rv10y_pct_1y": 97.0,
-        "y30_pct_5y": 97.0,
-        "s2s10_bp": 21.8,
-        "s10s30_bp": 38.9
+        "y2": 4.69,
+        "y10": 4.92,
+        "y30": 5.3,
+        "y10_chg_20d_bp": -0.6,
+        "rv10y_bp": 6.22,
+        "rv10y_pct_1y": 96.0,
+        "y30_pct_5y": 96.0,
+        "s2s10_bp": 23.3,
+        "s10s30_bp": 37.8
       }
     },
     "stress": {
@@ -107,25 +107,25 @@
         "stress_vix": "no"
       },
       "metrics": {
-        "oas_ig_bp": 99.0,
-        "oas_ig_z_1y": 3.13,
-        "oas_ig_date": "2026-11-26",
-        "vix": 23.8,
-        "vix_pct_1y": 88.0,
-        "hy_oas_bp": 377.0,
+        "oas_ig_bp": 97.0,
+        "oas_ig_z_1y": 2.73,
+        "oas_ig_date": "2026-11-27",
+        "vix": 22.0,
+        "vix_pct_1y": 85.0,
+        "hy_oas_bp": 368.0,
         "nfci": -0.44
       }
     },
     "cta": {
       "metrics": {
-        "dbmf": 31.66,
-        "sma100": 31.73,
-        "dist_sma100_pct": -0.23,
-        "dbmf_ret20_pct": -3.18,
-        "tlt_ret20_pct": 0.15,
-        "corr60": -0.73,
+        "dbmf": 31.82,
+        "sma100": 31.75,
+        "dist_sma100_pct": 0.23,
+        "dbmf_ret20_pct": -1.94,
+        "tlt_ret20_pct": 0.02,
+        "corr60": -0.72,
         "cut": "no",
-        "dbmf_pa_gap_20d_pct": -0.08
+        "dbmf_pa_gap_20d_pct": -0.16
       }
     },
     "equity": {
@@ -133,9 +133,9 @@
         "vs_sma200": "below"
       },
       "metrics": {
-        "ssac": 116.01,
-        "sma200": 118.47,
-        "dist_sma200_pct": -2.08,
+        "ssac": 116.85,
+        "sma200": 118.49,
+        "dist_sma200_pct": -1.39,
         "above_sma200_days": 0
       }
     },
@@ -181,27 +181,43 @@
   ],
   "warnings": [],
   "data_dates": {
-    "TLT": "2026-11-27",
-    "DBMF": "2026-11-27",
-    "DBMF.PA": "2026-11-27",
-    "ISAC.L": "2026-11-27",
-    "IB01.L": "2026-11-27",
-    "DGS2": "2026-11-25",
-    "DGS10": "2026-11-25",
-    "DTB3": "2026-11-25",
-    "BAMLC0A0CM": "2026-11-26",
-    "BAMLC0A4CBBB": "2026-11-26",
-    "BAA10Y": "2026-11-24",
-    "BAMLH0A0HYM2": "2026-11-26",
+    "TLT": "2026-11-30",
+    "DBMF": "2026-11-30",
+    "DBMF.PA": "2026-12-01",
+    "ISAC.L": "2026-12-01",
+    "IB01.L": "2026-12-01",
+    "DGS2": "2026-11-27",
+    "DGS10": "2026-11-27",
+    "DTB3": "2026-11-27",
+    "BAMLC0A0CM": "2026-11-27",
+    "BAMLC0A4CBBB": "2026-11-27",
+    "BAA10Y": "2026-11-27",
+    "BAMLH0A0HYM2": "2026-11-27",
     "NFCI": "2026-11-20",
     "CPIAUCSL": "2026-10-01",
     "PAYEMS": "2026-10-01",
     "UNRATE": "2026-10-01",
-    "^TNX": "2026-11-27",
-    "^TYX": "2026-11-27",
-    "^VIX": "2026-11-27"
+    "^TNX": "2026-11-30",
+    "^TYX": "2026-11-30",
+    "^VIX": "2026-12-01"
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "what": "ціль CTA",
+      "from": 10.0,
+      "to": 15.0
+    },
+    {
+      "what": "ціль Кеш",
+      "from": 25.0,
+      "to": 20.0
+    },
+    {
+      "what": "угоди тижня",
+      "from": 1,
+      "to": 1
+    }
+  ],
   "alert_log": [
     {
       "date": "2026-10-02",
@@ -543,6 +559,24 @@
       "date": "2026-11-23",
       "what": "угоди тижня",
       "from": 2,
+      "to": 1
+    },
+    {
+      "date": "2026-11-30",
+      "what": "ціль CTA",
+      "from": 10.0,
+      "to": 15.0
+    },
+    {
+      "date": "2026-11-30",
+      "what": "ціль Кеш",
+      "from": 25.0,
+      "to": 20.0
+    },
+    {
+      "date": "2026-11-30",
+      "what": "угоди тижня",
+      "from": 1,
       "to": 1
     }
   ]
