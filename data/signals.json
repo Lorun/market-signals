@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-02",
-  "generated_utc": "2026-12-03T08:45:24+00:00",
+  "as_of": "2026-12-03",
+  "generated_utc": "2026-12-03T21:44:29+00:00",
   "portfolio_as_of": "2026-10-19",
   "regime": {
     "current": "stress",
@@ -29,12 +29,12 @@
   },
   "actions_this_week": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "block": "cta",
       "from_weight": 10.2,
       "to_weight": 15.2,
       "reason": "CTA до цілі 20% (скоринг 8)",
-      "signal_date": "2026-12-02",
+      "signal_date": "2026-12-03",
       "when": "2026-12-07",
       "urgent": false,
       "preliminary": true
@@ -45,7 +45,7 @@
   "execute_on": "2026-12-07",
   "core": {
     "peak": 87.73,
-    "drawdown_pct": -9.03,
+    "drawdown_pct": -8.95,
     "ladder_step": 1,
     "next_step_pct": "−14% → ядро 40%",
     "paused": false,
@@ -73,29 +73,29 @@
         "vs_sma200": "below",
         "sma_cross": "death",
         "downtrend": "yes",
-        "rsi_divergence": "bearish"
+        "rsi_divergence": "none"
       },
       "metrics": {
-        "tlt": 79.8,
-        "sma50": 79.82,
-        "sma200": 82.47,
-        "dist_sma200_pct": -3.23,
-        "sma50_vs_sma200_pct": -3.2,
+        "tlt": 79.87,
+        "sma50": 79.83,
+        "sma200": 82.43,
+        "dist_sma200_pct": -3.11,
+        "sma50_vs_sma200_pct": -3.16,
         "above_sma200_days": 0,
-        "rsi": 43.6
+        "rsi": 44.2
       }
     },
     "rates": {
       "metrics": {
-        "y2": 4.84,
+        "y2": 4.86,
         "y10": 5.08,
-        "y30": 5.43,
-        "y10_chg_20d_bp": 12.4,
-        "rv10y_bp": 6.72,
-        "rv10y_pct_1y": 97.0,
+        "y30": 5.42,
+        "y10_chg_20d_bp": 18.2,
+        "rv10y_bp": 6.55,
+        "rv10y_pct_1y": 96.0,
         "y30_pct_5y": 98.0,
-        "s2s10_bp": 23.6,
-        "s10s30_bp": 34.9
+        "s2s10_bp": 21.6,
+        "s10s30_bp": 34.2
       }
     },
     "stress": {
@@ -106,25 +106,25 @@
         "stress_vix": "no"
       },
       "metrics": {
-        "oas_ig_bp": 95.0,
-        "oas_ig_z_1y": 2.31,
-        "oas_ig_date": "2026-12-01",
-        "vix": 18.4,
-        "vix_pct_1y": 62.0,
-        "hy_oas_bp": 351.0,
+        "oas_ig_bp": 94.0,
+        "oas_ig_z_1y": 2.12,
+        "oas_ig_date": "2026-12-02",
+        "vix": 18.5,
+        "vix_pct_1y": 65.0,
+        "hy_oas_bp": 348.0,
         "nfci": -0.41
       }
     },
     "cta": {
       "metrics": {
-        "dbmf": 32.2,
-        "sma100": 31.77,
-        "dist_sma100_pct": 1.34,
-        "dbmf_ret20_pct": -0.06,
-        "tlt_ret20_pct": -1.62,
+        "dbmf": 32.07,
+        "sma100": 31.79,
+        "dist_sma100_pct": 0.89,
+        "dbmf_ret20_pct": 1.84,
+        "tlt_ret20_pct": -2.31,
         "corr60": -0.73,
         "cut": "no",
-        "dbmf_pa_gap_20d_pct": 0.12
+        "dbmf_pa_gap_20d_pct": -0.93
       }
     },
     "equity": {
@@ -132,9 +132,9 @@
         "vs_sma200": "below"
       },
       "metrics": {
-        "ssac": 118.07,
-        "sma200": 118.55,
-        "dist_sma200_pct": -0.41,
+        "ssac": 118.35,
+        "sma200": 118.58,
+        "dist_sma200_pct": -0.2,
         "above_sma200_days": 0
       }
     },
@@ -180,34 +180,34 @@
   ],
   "warnings": [],
   "data_dates": {
-    "TLT": "2026-12-02",
-    "DBMF": "2026-12-02",
+    "TLT": "2026-12-03",
+    "DBMF": "2026-12-03",
     "DBMF.PA": "2026-12-03",
     "ISAC.L": "2026-12-03",
     "IB01.L": "2026-12-03",
-    "DGS2": "2026-12-01",
-    "DGS10": "2026-12-01",
-    "DTB3": "2026-12-01",
-    "BAMLC0A0CM": "2026-12-01",
-    "BAMLC0A4CBBB": "2026-12-01",
+    "DGS2": "2026-12-02",
+    "DGS10": "2026-12-02",
+    "DTB3": "2026-12-02",
+    "BAMLC0A0CM": "2026-12-02",
+    "BAMLC0A4CBBB": "2026-12-02",
     "BAA10Y": "2026-12-01",
-    "BAMLH0A0HYM2": "2026-12-01",
+    "BAMLH0A0HYM2": "2026-12-02",
     "NFCI": "2026-11-27",
     "CPIAUCSL": "2026-10-01",
     "PAYEMS": "2026-10-01",
     "UNRATE": "2026-10-01",
-    "^TNX": "2026-12-02",
-    "^TYX": "2026-12-02",
+    "^TNX": "2026-12-03",
+    "^TYX": "2026-12-03",
     "^VIX": "2026-12-03"
   },
-  "alerts": [],
-  "alert_log": [
+  "alerts": [
     {
-      "date": "2026-10-07",
       "what": "угоди тижня",
-      "from": 4,
-      "to": 4
-    },
+      "from": 1,
+      "to": 1
+    }
+  ],
+  "alert_log": [
     {
       "date": "2026-10-08",
       "what": "угоди тижня",
@@ -558,6 +558,12 @@
     },
     {
       "date": "2026-12-02",
+      "what": "угоди тижня",
+      "from": 1,
+      "to": 1
+    },
+    {
+      "date": "2026-12-03",
       "what": "угоди тижня",
       "from": 1,
       "to": 1
