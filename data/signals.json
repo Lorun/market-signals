@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-09",
-  "generated_utc": "2026-12-10T10:42:50+00:00",
+  "as_of": "2026-12-10",
+  "generated_utc": "2026-12-10T23:47:00+00:00",
   "portfolio_as_of": "2026-10-19",
   "regime": {
     "current": "stress",
@@ -10,15 +10,15 @@
     "confirm_days": 5
   },
   "portfolio": {
-    "core": 51.5,
-    "equity": 14.3,
-    "cta": 9.9,
-    "cash": 24.4
+    "core": 51.7,
+    "equity": 14.0,
+    "cta": 10.0,
+    "cash": 24.3
   },
   "model_weights": {
-    "core": 51.5,
-    "equity": 14.3,
-    "cta": 14.8,
+    "core": 51.7,
+    "equity": 14.0,
+    "cta": 14.9,
     "cash": 19.4
   },
   "target": {
@@ -40,12 +40,12 @@
       "preliminary": false
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "block": "cta",
-      "from_weight": 14.8,
+      "from_weight": 14.9,
       "to_weight": 10.0,
-      "reason": "скоринг CTA 5 → 10%",
-      "signal_date": "2026-12-09",
+      "reason": "CTA до цілі 10% (скоринг 5)",
+      "signal_date": "2026-12-10",
       "when": "2026-12-14",
       "urgent": false,
       "preliminary": true
@@ -56,7 +56,7 @@
   "execute_on": "2026-12-14",
   "core": {
     "peak": 87.38,
-    "drawdown_pct": -7.22,
+    "drawdown_pct": -6.67,
     "ladder_step": 1,
     "next_step_pct": "−14% → ядро 40%",
     "paused": false,
@@ -88,26 +88,26 @@
         "rsi_divergence": "none"
       },
       "metrics": {
-        "tlt": 81.07,
-        "sma50": 79.74,
-        "sma200": 82.0,
-        "dist_sma200_pct": -1.13,
-        "sma50_vs_sma200_pct": -2.75,
+        "tlt": 81.55,
+        "sma50": 79.84,
+        "sma200": 81.97,
+        "dist_sma200_pct": -0.51,
+        "sma50_vs_sma200_pct": -2.6,
         "above_sma200_days": 0,
-        "rsi": 55.5
+        "rsi": 58.9
       }
     },
     "rates": {
       "metrics": {
-        "y2": 4.83,
-        "y10": 4.94,
-        "y30": 5.31,
-        "y10_chg_20d_bp": -4.6,
-        "rv10y_bp": 6.2,
-        "rv10y_pct_1y": 94.0,
+        "y2": 4.78,
+        "y10": 4.93,
+        "y30": 5.3,
+        "y10_chg_20d_bp": -6.9,
+        "rv10y_bp": 6.19,
+        "rv10y_pct_1y": 93.0,
         "y30_pct_5y": 96.0,
-        "s2s10_bp": 10.7,
-        "s10s30_bp": 37.5
+        "s2s10_bp": 14.9,
+        "s10s30_bp": 37.4
       }
     },
     "stress": {
@@ -115,28 +115,28 @@
         "stress": "yes",
         "stress_rates": "no",
         "stress_credit": "yes",
-        "stress_vix": "no"
+        "stress_vix": "yes"
       },
       "metrics": {
         "oas_ig_bp": 95.0,
-        "oas_ig_z_1y": 2.17,
-        "oas_ig_date": "2026-12-08",
-        "vix": 20.7,
-        "vix_pct_1y": 80.0,
-        "hy_oas_bp": 360.0,
+        "oas_ig_z_1y": 2.14,
+        "oas_ig_date": "2026-12-09",
+        "vix": 26.2,
+        "vix_pct_1y": 94.0,
+        "hy_oas_bp": 365.0,
         "nfci": -0.42
       }
     },
     "cta": {
       "metrics": {
-        "dbmf": 31.49,
-        "sma100": 31.82,
-        "dist_sma100_pct": -1.04,
-        "dbmf_ret20_pct": -0.35,
-        "tlt_ret20_pct": 0.64,
-        "corr60": -0.73,
+        "dbmf": 31.69,
+        "sma100": 31.83,
+        "dist_sma100_pct": -0.43,
+        "dbmf_ret20_pct": -0.5,
+        "tlt_ret20_pct": 1.18,
+        "corr60": -0.71,
         "cut": "no",
-        "dbmf_pa_gap_20d_pct": -0.9
+        "dbmf_pa_gap_20d_pct": -1.29
       }
     },
     "equity": {
@@ -144,21 +144,21 @@
         "vs_sma200": "below"
       },
       "metrics": {
-        "ssac": 116.56,
+        "ssac": 114.44,
         "sma200": 118.66,
-        "dist_sma200_pct": -1.77,
+        "dist_sma200_pct": -3.56,
         "above_sma200_days": 0
       }
     },
     "macro": {
       "states": {
-        "inflation": "accelerating",
+        "inflation": "stable",
         "labor": "mixed"
       },
       "metrics": {
-        "cpi_yoy": 4.08,
-        "cpi_yoy_3m_ago": 3.54,
-        "cpi_date": "2026-10-01",
+        "cpi_yoy": 3.73,
+        "cpi_yoy_3m_ago": 3.71,
+        "cpi_date": "2026-11-01",
         "nfp_last_k": -6.0,
         "nfp_3m_avg_k": 47.0,
         "unrate": 4.0,
@@ -197,26 +197,28 @@
       "reason": "CTA до цілі 15% (скоринг 7)"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "DBMF.PA: денного закриття 2026-12-10 на Yahoo ще немає — взято останню погодинну ціну (наступний запуск замінить офіційним закриттям)"
+  ],
   "data_dates": {
-    "TLT": "2026-12-09",
-    "DBMF": "2026-12-09",
+    "TLT": "2026-12-10",
+    "DBMF": "2026-12-10",
     "DBMF.PA": "2026-12-10",
     "ISAC.L": "2026-12-10",
     "IB01.L": "2026-12-10",
-    "DGS2": "2026-12-08",
-    "DGS10": "2026-12-08",
-    "DTB3": "2026-12-08",
-    "BAMLC0A0CM": "2026-12-08",
-    "BAMLC0A4CBBB": "2026-12-08",
-    "BAA10Y": "2026-12-08",
-    "BAMLH0A0HYM2": "2026-12-08",
+    "DGS2": "2026-12-09",
+    "DGS10": "2026-12-09",
+    "DTB3": "2026-12-09",
+    "BAMLC0A0CM": "2026-12-09",
+    "BAMLC0A4CBBB": "2026-12-09",
+    "BAA10Y": "2026-12-09",
+    "BAMLH0A0HYM2": "2026-12-09",
     "NFCI": "2026-12-04",
-    "CPIAUCSL": "2026-10-01",
+    "CPIAUCSL": "2026-11-01",
     "PAYEMS": "2026-11-01",
     "UNRATE": "2026-11-01",
-    "^TNX": "2026-12-09",
-    "^TYX": "2026-12-09",
+    "^TNX": "2026-12-10",
+    "^TYX": "2026-12-10",
     "^VIX": "2026-12-10"
   },
   "alerts": [
@@ -227,12 +229,6 @@
     }
   ],
   "alert_log": [
-    {
-      "date": "2026-10-14",
-      "what": "ціль CTA",
-      "from": 25.0,
-      "to": 20.0
-    },
     {
       "date": "2026-10-14",
       "what": "ціль Кеш",
@@ -583,6 +579,12 @@
     },
     {
       "date": "2026-12-09",
+      "what": "угоди тижня",
+      "from": 2,
+      "to": 2
+    },
+    {
+      "date": "2026-12-10",
       "what": "угоди тижня",
       "from": 2,
       "to": 2
