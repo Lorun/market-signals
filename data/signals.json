@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-24",
-  "generated_utc": "2026-12-24T14:41:10+00:00",
+  "generated_utc": "2026-12-25T02:44:01+00:00",
   "portfolio_as_of": "2026-10-19",
   "regime": {
     "current": "stress",
@@ -33,7 +33,7 @@
   "execute_on": "2026-12-28",
   "core": {
     "peak": 87.02,
-    "drawdown_pct": -8.3,
+    "drawdown_pct": -8.45,
     "ladder_step": 1,
     "next_step_pct": "−14% → ядро 40%",
     "paused": false,
@@ -44,7 +44,7 @@
     ]
   },
   "cta_score": {
-    "total": 5,
+    "total": 4,
     "weight": 10.0,
     "cut": false,
     "components": {
@@ -52,7 +52,7 @@
       "sma50_vs_sma200": 1,
       "y10_chg": 1,
       "rates_vol": 1,
-      "dbmf_vs_sma100": 1
+      "dbmf_vs_sma100": 0
     }
   },
   "tracks": {
@@ -64,26 +64,26 @@
         "rsi_divergence": "none"
       },
       "metrics": {
-        "tlt": 79.79,
+        "tlt": 79.67,
         "sma50": 80.28,
         "sma200": 81.39,
-        "dist_sma200_pct": -1.96,
+        "dist_sma200_pct": -2.12,
         "sma50_vs_sma200_pct": -1.36,
         "above_sma200_days": 0,
-        "rsi": 44.1
+        "rsi": 43.0
       }
     },
     "rates": {
       "metrics": {
         "y2": 4.85,
-        "y10": 5.02,
-        "y30": 5.42,
-        "y10_chg_20d_bp": 17.1,
-        "rv10y_bp": 4.88,
+        "y10": 5.03,
+        "y30": 5.43,
+        "y10_chg_20d_bp": 18.0,
+        "rv10y_bp": 4.87,
         "rv10y_pct_1y": 65.0,
         "y30_pct_5y": 98.0,
         "s2s10_bp": 17.8,
-        "s10s30_bp": 40.2
+        "s10s30_bp": 40.4
       }
     },
     "stress": {
@@ -94,25 +94,25 @@
         "stress_vix": "no"
       },
       "metrics": {
-        "oas_ig_bp": 97.0,
-        "oas_ig_z_1y": 2.08,
-        "oas_ig_date": "2026-12-22",
-        "vix": 15.4,
-        "vix_pct_1y": 15.0,
-        "hy_oas_bp": 358.0,
+        "oas_ig_bp": 96.0,
+        "oas_ig_z_1y": 1.92,
+        "oas_ig_date": "2026-12-23",
+        "vix": 14.8,
+        "vix_pct_1y": 5.0,
+        "hy_oas_bp": 355.0,
         "nfci": -0.44
       }
     },
     "cta": {
       "metrics": {
-        "dbmf": 31.92,
+        "dbmf": 31.9,
         "sma100": 31.91,
-        "dist_sma100_pct": 0.0,
-        "dbmf_ret20_pct": 1.29,
-        "tlt_ret20_pct": -2.19,
+        "dist_sma100_pct": -0.05,
+        "dbmf_ret20_pct": 1.24,
+        "tlt_ret20_pct": -2.34,
         "corr60": -0.68,
         "cut": "no",
-        "dbmf_pa_gap_20d_pct": 0.33
+        "dbmf_pa_gap_20d_pct": 0.23
       }
     },
     "equity": {
@@ -180,7 +180,9 @@
       "reason": "CTA до цілі 10% (скоринг 5)"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "DBMF.PA, ISAC.L, IB01.L: денного закриття 2026-12-24 на Yahoo ще немає — взято останню погодинну ціну (наступний запуск замінить офіційним закриттям)"
+  ],
   "data_dates": {
     "TLT": "2026-12-24",
     "DBMF": "2026-12-24",
@@ -190,10 +192,10 @@
     "DGS2": "2026-12-22",
     "DGS10": "2026-12-22",
     "DTB3": "2026-12-22",
-    "BAMLC0A0CM": "2026-12-22",
-    "BAMLC0A4CBBB": "2026-12-22",
-    "BAA10Y": "2026-12-22",
-    "BAMLH0A0HYM2": "2026-12-22",
+    "BAMLC0A0CM": "2026-12-23",
+    "BAMLC0A4CBBB": "2026-12-23",
+    "BAA10Y": "2026-12-23",
+    "BAMLH0A0HYM2": "2026-12-23",
     "NFCI": "2026-12-18",
     "CPIAUCSL": "2026-11-01",
     "PAYEMS": "2026-11-01",
